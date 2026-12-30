@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local source assets and large intermediates
+assets/source/*
+!assets/source/README.md
+assets/export/*
+!assets/export/README.md
+
+# Build output
+build/
+*.bsp
+*.wad
+*.log
+*.err
+*.pts
+*.prt
+*.lin
+*.map~
